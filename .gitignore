@@ -1,0 +1,5 @@
+agvi.log
+agvi.lock
+dict/chua-dich.txt
+__pycache__/
+*.pyc
